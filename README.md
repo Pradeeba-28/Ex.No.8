@@ -1,6 +1,5 @@
 ## Exp 8: Reproducing an Image Using Prompts for Image Generation
 
-# Date : 05-12-2026
 # Reg. No. : 212225040306
 
 ## 1. AIM
